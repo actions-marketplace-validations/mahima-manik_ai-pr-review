@@ -15,7 +15,7 @@ jobs:
     name: AI Peer review
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6.0.2
       
       - name: AI Peer review
         id: ai-peer-review
